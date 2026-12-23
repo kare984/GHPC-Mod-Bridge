@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.zh-CN.md
+!/CHANGELOG.md
+!/build.ps1
+!/src/
+!/src/*.cs

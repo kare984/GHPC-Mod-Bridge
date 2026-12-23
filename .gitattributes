@@ -1,0 +1,11 @@
+* text=auto
+*.cs text eol=lf
+*.csproj text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.png binary
+*.jpg binary
+*.json binary
+*.bytes binary
+.gitattributes text eol=lf
+.gitignore text eol=lf
