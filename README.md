@@ -4,7 +4,7 @@
 
 **GHPC Mod Bridge** is a MelonLoader plugin for *Gunner, HEAT, PC!* that helps community mods run together. It loads before vehicle mods, checks the installed versions and applies matching fixes in memory. Your original mod files stay on disk.
 
-You can run it with **no T-72 mods installed**. Starting with T-72B3A 0.2.38, this plugin carries the community compatibility fixes previously maintained in B3A.
+**No T-72 mod is required.** Download this plugin on its own or update it independently. The [revised T-72B3A 0.2.38 full ZIP](https://github.com/kare984/GHPC-T72B3A/releases/tag/v0.2.38) includes the same 0.1.0 plugin. If you already installed its `Plugins` folder, you are all set. Keep one copy at `Bin/Plugins/GHPCModBridge.dll` and keep the newer version when updating the vehicle.
 
 ## Install or update
 
